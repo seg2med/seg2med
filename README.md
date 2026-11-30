@@ -2,6 +2,18 @@
 
 **Segmentation-guided CT/MR image synthesis with physics-informed image priors.**
 
+<p align="center">
+  <a href="https://seg2med.musetee.org/"><img src="https://img.shields.io/badge/%F0%9F%A7%AA_LIVE_DEMO-try_seg2med_in_your_browser%2C_no_install_needed-e05d44?style=for-the-badge" alt="Live demo: try seg2med in your browser, no install needed"></a>
+</p>
+
+<p align="center">
+  <a href="https://seg2med.musetee.org/"><b>▶ Live demo</b></a> ·
+  <a href="#installation">Installation</a> ·
+  <a href="#step-1--prepare-masks-and-image-priors">Prepare</a> ·
+  <a href="#step-2--generate-images-with-a-trained-model">Generate</a> ·
+  <a href="#gallery">Gallery</a>
+</p>
+
 ![seg2med workflow: segmentation, physics-informed priors, and CT/MR image synthesis](figures/workflow.png)
 
 Starting from a CT or MR volume, seg2med creates organ/tissue segmentations,
